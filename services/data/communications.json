@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "type": "announcement",
+    "title": "Mantenimiento de Ascensores",
+    "content": "Se realizará mantenimiento preventivo de los ascensores el próximo sábado de 9:00 a 17:00 horas. Durante este período, los ascensores no estarán disponibles.",
+    "author": "Administración",
+    "date": "2024-01-15",
+    "priority": "high",
+    "recipients": "all",
+    "status": "published",
+    "attachments": []
+  },
+  {
+    "id": "2",
+    "type": "notice",
+    "title": "Nuevas Normas de Convivencia",
+    "content": "Se han actualizado las normas de convivencia del edificio. Por favor, revisen el documento adjunto y confirmen su lectura.",
+    "author": "Consorcio",
+    "date": "2024-01-10",
+    "priority": "medium",
+    "recipients": "owners",
+    "status": "published",
+    "attachments": ["normas-convivencia-2024.pdf"]
+  },
+  {
+    "id": "3",
+    "type": "emergency",
+    "title": "Corte de Agua Programado",
+    "content": "La empresa de servicios realizará trabajos de mantenimiento en la red. Habrá corte de agua el miércoles de 10:00 a 16:00 horas.",
+    "author": "Administración",
+    "date": "2024-01-12",
+    "priority": "high",
+    "recipients": "all",
+    "status": "published",
+    "attachments": []
+  },
+  {
+    "id": "4",
+    "type": "meeting",
+    "title": "Convocatoria Asamblea Ordinaria",
+    "content": "Se convoca a asamblea ordinaria para el día 25 de enero a las 19:00 horas en el salón de usos múltiples.",
+    "author": "Consorcio",
+    "date": "2024-01-08",
+    "priority": "high",
+    "recipients": "owners",
+    "status": "published",
+    "attachments": ["orden-del-dia.pdf", "balance-2023.pdf"]
+  }
+]

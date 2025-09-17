@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "name": "Reglamento Interno 2024",
+    "type": "regulation",
+    "category": "legal",
+    "uploadDate": "2024-01-01",
+    "size": "2.5 MB",
+    "format": "PDF",
+    "description": "Reglamento interno actualizado para el año 2024",
+    "url": "/documents/reglamento-interno-2024.pdf",
+    "access": "all"
+  },
+  {
+    "id": "2",
+    "name": "Balance Financiero 2023",
+    "type": "financial",
+    "category": "finance",
+    "uploadDate": "2024-01-05",
+    "size": "1.8 MB",
+    "format": "PDF",
+    "description": "Estado financiero y balance del ejercicio 2023",
+    "url": "/documents/balance-2023.pdf",
+    "access": "owners"
+  },
+  {
+    "id": "3",
+    "name": "Acta Asamblea Diciembre 2023",
+    "type": "meeting",
+    "category": "legal",
+    "uploadDate": "2023-12-20",
+    "size": "850 KB",
+    "format": "PDF",
+    "description": "Acta de la asamblea ordinaria de diciembre 2023",
+    "url": "/documents/acta-diciembre-2023.pdf",
+    "access": "owners"
+  },
+  {
+    "id": "4",
+    "name": "Contrato Limpieza",
+    "type": "contract",
+    "category": "services",
+    "uploadDate": "2024-01-03",
+    "size": "1.2 MB",
+    "format": "PDF",
+    "description": "Contrato de servicios de limpieza vigente",
+    "url": "/documents/contrato-limpieza.pdf",
+    "access": "admin"
+  },
+  {
+    "id": "5",
+    "name": "Seguro del Edificio",
+    "type": "insurance",
+    "category": "legal",
+    "uploadDate": "2024-01-01",
+    "size": "3.1 MB",
+    "format": "PDF",
+    "description": "Póliza de seguro del edificio renovada",
+    "url": "/documents/seguro-edificio-2024.pdf",
+    "access": "owners"
+  }
+]

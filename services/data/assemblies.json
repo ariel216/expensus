@@ -1,0 +1,137 @@
+[
+  {
+    "id": "1",
+    "title": "Asamblea Ordinaria Enero 2024",
+    "type": "ordinary",
+    "date": "2024-01-25T19:00:00",
+    "location": "Salón de Usos Múltiples",
+    "status": "scheduled",
+    "description": "Asamblea ordinaria para tratar temas del primer trimestre del año",
+    "agenda": [
+      {
+        "id": "1",
+        "order": 1,
+        "title": "Lectura y aprobación del acta anterior",
+        "description": "Revisión del acta de la asamblea de diciembre 2023",
+        "type": "administrative"
+      },
+      {
+        "id": "2",
+        "order": 2,
+        "title": "Informe de administración",
+        "description": "Presentación del estado general del edificio",
+        "type": "report"
+      },
+      {
+        "id": "3",
+        "order": 3,
+        "title": "Balance financiero 2023",
+        "description": "Presentación y aprobación del balance del ejercicio anterior",
+        "type": "financial"
+      },
+      {
+        "id": "4",
+        "order": 4,
+        "title": "Presupuesto 2024",
+        "description": "Aprobación del presupuesto para el nuevo ejercicio",
+        "type": "financial"
+      },
+      {
+        "id": "5",
+        "order": 5,
+        "title": "Renovación contrato de limpieza",
+        "description": "Evaluación de propuestas para el servicio de limpieza",
+        "type": "contract"
+      }
+    ],
+    "attendees": [
+      {
+        "unitId": "101",
+        "ownerId": "1",
+        "status": "confirmed",
+        "proxy": null
+      },
+      {
+        "unitId": "102",
+        "ownerId": "2",
+        "status": "pending",
+        "proxy": null
+      },
+      {
+        "unitId": "201",
+        "ownerId": "3",
+        "status": "confirmed",
+        "proxy": "1"
+      }
+    ],
+    "decisions": [],
+    "createdAt": "2024-01-08",
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "2",
+    "title": "Asamblea Extraordinaria - Obras Fachada",
+    "type": "extraordinary",
+    "date": "2024-02-15T20:00:00",
+    "location": "Salón de Usos Múltiples",
+    "status": "completed",
+    "description": "Asamblea extraordinaria para tratar la reparación de la fachada del edificio",
+    "agenda": [
+      {
+        "id": "1",
+        "order": 1,
+        "title": "Informe técnico sobre estado de fachada",
+        "description": "Presentación del informe de la empresa especializada",
+        "type": "technical"
+      },
+      {
+        "id": "2",
+        "order": 2,
+        "title": "Presupuestos para reparación",
+        "description": "Evaluación de tres presupuestos recibidos",
+        "type": "financial"
+      },
+      {
+        "id": "3",
+        "order": 3,
+        "title": "Aprobación de obras y financiamiento",
+        "description": "Votación para aprobar las obras y su financiamiento",
+        "type": "decision"
+      }
+    ],
+    "attendees": [
+      {
+        "unitId": "101",
+        "ownerId": "1",
+        "status": "attended",
+        "proxy": null
+      },
+      {
+        "unitId": "102",
+        "ownerId": "2",
+        "status": "attended",
+        "proxy": null
+      },
+      {
+        "unitId": "201",
+        "ownerId": "3",
+        "status": "absent",
+        "proxy": "1"
+      }
+    ],
+    "decisions": [
+      {
+        "agendaItemId": "3",
+        "title": "Aprobación obras fachada",
+        "description": "Se aprueba la realización de obras de reparación de fachada",
+        "votesFor": 8,
+        "votesAgainst": 1,
+        "abstentions": 1,
+        "result": "approved",
+        "amount": 45000
+      }
+    ],
+    "createdAt": "2024-02-01",
+    "updatedAt": "2024-02-16"
+  }
+]

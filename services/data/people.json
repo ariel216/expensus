@@ -1,0 +1,90 @@
+[
+  {
+    "id": "owner-1",
+    "name": "María González",
+    "email": "maria.gonzalez@email.com",
+    "phone": "+54 11 1234-5678",
+    "document": "12345678",
+    "type": "owner",
+    "unitIds": ["unit-1"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "owner-2",
+    "name": "Carlos Rodríguez",
+    "email": "carlos.rodriguez@email.com",
+    "phone": "+54 11 2345-6789",
+    "document": "23456789",
+    "type": "owner",
+    "unitIds": ["unit-2"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "owner-3",
+    "name": "Ana Martínez",
+    "email": "ana.martinez@email.com",
+    "phone": "+54 11 3456-7890",
+    "document": "34567890",
+    "type": "owner",
+    "unitIds": ["unit-3"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "owner-4",
+    "name": "Luis Fernández",
+    "email": "luis.fernandez@email.com",
+    "phone": "+54 11 4567-8901",
+    "document": "45678901",
+    "type": "owner",
+    "unitIds": ["unit-4"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "owner-5",
+    "name": "Comercial SA",
+    "email": "info@comercialsa.com",
+    "phone": "+54 11 5678-9012",
+    "document": "30123456789",
+    "type": "owner",
+    "unitIds": ["unit-5"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "tenant-1",
+    "name": "Pedro Sánchez",
+    "email": "pedro.sanchez@email.com",
+    "phone": "+54 11 6789-0123",
+    "document": "56789012",
+    "type": "tenant",
+    "unitIds": ["unit-1"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "tenant-2",
+    "name": "Laura López",
+    "email": "laura.lopez@email.com",
+    "phone": "+54 11 7890-1234",
+    "document": "67890123",
+    "type": "tenant",
+    "unitIds": ["unit-4"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "tenant-3",
+    "name": "Restaurante El Buen Sabor",
+    "email": "contacto@elbuensabor.com",
+    "phone": "+54 11 8901-2345",
+    "document": "30987654321",
+    "type": "tenant",
+    "unitIds": ["unit-5"],
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  }
+]

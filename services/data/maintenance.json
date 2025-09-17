@@ -1,0 +1,46 @@
+[
+  {
+    "id": "maint-1",
+    "unitId": "unit-1",
+    "title": "Pérdida de agua en baño",
+    "description": "Hay una pérdida de agua en el baño principal que está afectando al departamento de abajo",
+    "category": "plumbing",
+    "priority": "high",
+    "status": "in-progress",
+    "assignedTo": "prov-3",
+    "cost": 15000,
+    "requestedBy": "owner-1",
+    "requestedDate": "2024-02-01T09:00:00Z",
+    "createdAt": "2024-02-01T09:00:00Z",
+    "updatedAt": "2024-02-02T14:30:00Z"
+  },
+  {
+    "id": "maint-2",
+    "unitId": "unit-5",
+    "title": "Problema eléctrico en local comercial",
+    "description": "Se corta la luz constantemente en el local comercial",
+    "category": "electrical",
+    "priority": "urgent",
+    "status": "completed",
+    "assignedTo": "prov-3",
+    "cost": 25000,
+    "requestedBy": "tenant-3",
+    "requestedDate": "2024-01-28T16:00:00Z",
+    "completedDate": "2024-01-30T11:00:00Z",
+    "createdAt": "2024-01-28T16:00:00Z",
+    "updatedAt": "2024-01-30T11:00:00Z"
+  },
+  {
+    "id": "maint-3",
+    "unitId": "common",
+    "title": "Limpieza profunda del hall de entrada",
+    "description": "Realizar limpieza profunda y encerado del hall principal",
+    "category": "cleaning",
+    "priority": "medium",
+    "status": "pending",
+    "requestedBy": "admin",
+    "requestedDate": "2024-02-05T10:00:00Z",
+    "createdAt": "2024-02-05T10:00:00Z",
+    "updatedAt": "2024-02-05T10:00:00Z"
+  }
+]

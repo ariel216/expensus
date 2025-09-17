@@ -1,0 +1,55 @@
+[
+  {
+    "id": "prov-1",
+    "name": "Limpieza Total SRL",
+    "service": "Limpieza",
+    "contact": "Roberto Díaz",
+    "email": "contacto@limpiezatotal.com",
+    "phone": "+54 11 1111-2222",
+    "contractStart": "2024-01-01T00:00:00Z",
+    "contractEnd": "2024-12-31T00:00:00Z",
+    "monthlyAmount": 180000,
+    "status": "active",
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": "prov-2",
+    "name": "Seguridad Integral SA",
+    "service": "Seguridad",
+    "contact": "Miguel Torres",
+    "email": "info@seguridadintegral.com",
+    "phone": "+54 11 2222-3333",
+    "contractStart": "2024-01-01T00:00:00Z",
+    "contractEnd": "2024-12-31T00:00:00Z",
+    "monthlyAmount": 320000,
+    "status": "active",
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": "prov-3",
+    "name": "Mantenimiento Express",
+    "service": "Mantenimiento",
+    "contact": "Jorge Herrera",
+    "email": "jorge@mantenimientoexpress.com",
+    "phone": "+54 11 3333-4444",
+    "status": "active",
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": "prov-4",
+    "name": "Ascensores Premium",
+    "service": "Mantenimiento de Ascensores",
+    "contact": "Sandra Vega",
+    "email": "sandra@ascensorespremium.com",
+    "phone": "+54 11 4444-5555",
+    "contractStart": "2024-01-01T00:00:00Z",
+    "contractEnd": "2024-12-31T00:00:00Z",
+    "monthlyAmount": 85000,
+    "status": "active",
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": "2024-01-01T10:00:00Z"
+  }
+]

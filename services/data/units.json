@@ -1,0 +1,65 @@
+[
+  {
+    "id": "unit-1",
+    "number": "1A",
+    "floor": 1,
+    "type": "apartment",
+    "surface": 85.5,
+    "coOwnershipCoefficient": 0.045,
+    "ownerId": "owner-1",
+    "tenantId": "tenant-1",
+    "status": "occupied",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "unit-2",
+    "number": "1B",
+    "floor": 1,
+    "type": "apartment",
+    "surface": 92.0,
+    "coOwnershipCoefficient": 0.048,
+    "ownerId": "owner-2",
+    "status": "occupied",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "unit-3",
+    "number": "2A",
+    "floor": 2,
+    "type": "apartment",
+    "surface": 85.5,
+    "coOwnershipCoefficient": 0.045,
+    "ownerId": "owner-3",
+    "status": "vacant",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "unit-4",
+    "number": "2B",
+    "floor": 2,
+    "type": "apartment",
+    "surface": 92.0,
+    "coOwnershipCoefficient": 0.048,
+    "ownerId": "owner-4",
+    "tenantId": "tenant-2",
+    "status": "occupied",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "unit-5",
+    "number": "PB-1",
+    "floor": 0,
+    "type": "commercial",
+    "surface": 120.0,
+    "coOwnershipCoefficient": 0.065,
+    "ownerId": "owner-5",
+    "tenantId": "tenant-3",
+    "status": "occupied",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  }
+]
